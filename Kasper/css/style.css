@@ -1,0 +1,90 @@
+
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+header{
+  position: absolute;
+  top:0px;
+  left: 0px;
+  width: 100%;
+  z-index: 10;
+}
+
+nav .container {
+  border-bottom: 1px solid #a2a2a2;
+}
+nav .container .logo{
+    width: 200px;
+}
+
+main .landing{
+  position: relative;
+  height: 100vh;
+  background: url(../images/landing.jpg) center center/cover no-repeat;
+  
+}
+main .landing::before{
+
+  content: "";
+  position: absolute;
+  width: 100%;
+  top: 0px;
+  left: 0px;
+  height: 100vh;
+  background-color:  hsl(0, 0%, 0%,.5);
+  z-index: 1;
+}
+.nav-link{
+  font-size:21px ;
+  color: rgb(255, 255, 255);
+
+}
+ header .navbar-nav .nav-link.active ,
+ header .navbar-nav .nav-link:focus{
+  color: aqua;
+}
+.navbar-collapse form button{
+  color: aliceblue;
+}
+.carousel{
+  height: 100vh;
+}
+.carousel-inner .carousel-item .content{
+  background-color: rgba(15, 116, 143, 0.7);
+}
+
+.carousel-item{
+  position: relative;
+  height: 100vh;
+  /*display: flex;*/
+
+ 
+ 
+} 
+
+.carousel-item .content{
+  position: absolute;
+  padding: 50px 0px 50px 15%;
+  color: rgb(255, 255, 255);
+  z-index: 1;
+   width: 50%;
+   top: 50%;
+   left: 0;
+   transform: translateY(-50%);
+  
+}
+.carousel-item .content h2{
+  padding-bottom:13px ;
+  line-height: 1.5;
+  
+}
+.carousel-item .content p{
+  
+  line-height: 2;
+  
+}

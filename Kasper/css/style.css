@@ -1,5 +1,4 @@
-
-*{
+* {
   padding: 0px;
   margin: 0px;
   box-sizing: border-box;
@@ -7,9 +6,10 @@
 html {
   scroll-behavior: smooth;
 }
-header{
+/* --------Start header------------*/
+header {
   position: absolute;
-  top:0px;
+  top: 0px;
   left: 0px;
   width: 100%;
   z-index: 10;
@@ -18,73 +18,264 @@ header{
 nav .container {
   border-bottom: 1px solid #a2a2a2;
 }
-nav .container .logo{
-    width: 200px;
+nav .container .logo {
+  width: 200px;
 }
+/* -------- End header------------*/
 
-main .landing{
+/* -------- Start Main------------*/
+
+/* --------Start landing------------*/
+
+main .landing {
   position: relative;
   height: 100vh;
   background: url(../images/landing.jpg) center center/cover no-repeat;
-  
 }
-main .landing::before{
-
+main .landing::before {
   content: "";
   position: absolute;
   width: 100%;
   top: 0px;
   left: 0px;
   height: 100vh;
-  background-color:  hsl(0, 0%, 0%,.5);
+  background-color: hsl(0, 0%, 0%, 0.5);
   z-index: 1;
 }
-.nav-link{
-  font-size:21px ;
+.nav-link {
+  font-size: 21px;
   color: rgb(255, 255, 255);
-
 }
- header .navbar-nav .nav-link.active ,
- header .navbar-nav .nav-link:focus{
+header .navbar-nav .nav-link.active,
+header .navbar-nav .nav-link:focus {
   color: aqua;
 }
-.navbar-collapse form button{
+.navbar-collapse form button {
   color: aliceblue;
 }
-.carousel{
+.carousel {
   height: 100vh;
 }
-.carousel-inner .carousel-item .content{
+.carousel-inner .carousel-item .content {
   background-color: rgba(15, 116, 143, 0.7);
 }
 
-.carousel-item{
+.carousel-item {
   position: relative;
   height: 100vh;
   /*display: flex;*/
+}
 
- 
- 
-} 
-
-.carousel-item .content{
+.carousel-item .content {
   position: absolute;
   padding: 50px 0px 50px 15%;
   color: rgb(255, 255, 255);
   z-index: 1;
-   width: 50%;
-   top: 50%;
-   left: 0;
-   transform: translateY(-50%);
-  
+  width: 50%;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
 }
-.carousel-item .content h2{
-  padding-bottom:13px ;
+.carousel-item .content h2 {
+  padding-bottom: 13px;
   line-height: 1.5;
+}
+.carousel-item .content p {
+  line-height: 2;
+}
+/* --------End  Landing------------*/
+
+/* --------Start services------------*/
+
+.services {
+  
+  padding-bottom: 60px;
+}
+
+.services .container .heading {
+  width: 100%;
+  text-align: center;
+  padding: 100px;
+}
+.services .container .heading h1 {
+  position: relative;
+  text-transform: uppercase;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+.services .container .heading h1::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -20px;
+  width: 120px;
+  height: 2px;
+  transform: translateX(-50%);
+  background-color: black;
+}
+
+.services .container .heading h1::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -29px;
+  width: 20px;
+  height: 20px;
+  transform: translateX(-50%);
+  background-color: rgb(255, 255, 255);
+  border: 2px solid black;
+
+  border-radius: 50%;
+}
+
+.services .container .heading p {
+  width: 500px;
+  max-width: 100%;
+  margin: 40px auto 0;
+  line-height: 2;
+  color: #777;
+  text-align: center;
+}
+.item {
+  margin-bottom: 60px;
+  display: flex;
+  justify-content: center;
+}
+.item i {
+  font-size: 58px;
+  margin-right: 50px;
+}
+.cont {
+  margin-right: 30px;
+}
+.cont h3 {
+  font-size: 25px;
+  color: rgb(25, 200, 250);
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+.cont p {
+  color: #777;
+  font-size: 16px;
+  line-height: 2;
+}
+/* --------End services------------*/
+
+/* --------Start features------------*/
+
+.features {
+  background: url(../images/design-features.jpg) center center/cover no-repeat;
+  min-height: 80vh;
+  position: relative;
+  overflow: hidden;
+ 
   
 }
-.carousel-item .content p{
-  
+.features::before{
+   content: "";
+  position: absolute;
+  width: 100%;
+  top: 0px;
+  left: 0px;
+  height: 100vh;
+  background-color: hsl(0, 0%, 0%, 0.5);
+  z-index: 1;
+}
+
+.features .container .row .imag{
+ position: absolute;
+  bottom:-100px;
+  left: 150px;
+  z-index: 2;
+
+}
+
+
+.features .container .row .content{  
+ position: absolute;
+ right: -30px;
+ top: 130px;
+ background-color: rgba(15, 116, 143, 0.7);
+ border-radius: 15px;
+ padding:40px 50px 20px 50px ;
+ z-index: 2;
+
+}
+.features .container .row .content h3{  
+
+  color: rgb(255, 255, 255);
+  font-size: 26px;
+  font-weight: bold;
+  padding-bottom: 50px;
+   text-transform: uppercase;
+
+}
+.feat{
+  display: flex;
+  justify-content: flex-start;
+ color: rgb(255, 255, 255);
+ padding-bottom: 15px;
+
+}
+.feat i{
+  font-size: 25px;
+  margin-right: 20px;
+}
+.feat p{
+  font-size: 18px;
+}
+
+/* --------End features------------*/
+
+
+/* --------Start Portfolio------------*/
+
+.portfolio{
+  padding-top: 100px;
+}
+.portfolio .container .heading{
+  text-align: center;
+}
+.portfolio .container .heading h1{
+  position: relative;
+  text-transform: uppercase;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+
+}
+.portfolio .container .heading h1::before{
+  content: "";
+  position: absolute;
+  background-color: black;
+  left: 50%;
+  bottom: -20px;
+  width: 120px;
+  height: 2px;
+  transform: translateX(-50%);
+}
+.portfolio .container .heading h1::after{
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  left: 50%;
+  bottom: -30px;
+  width: 20px;
+  background-color: white;
+  height: 20px;
+  border: 2px solid black;
+  transform: translateX(-50%);
+
+
+}
+.portfolio .container .row{
+row-gap: 10px;  
+}
+.portfolio .container .heading p{
+  width: 500px;
+  max-width: 100%;
+  margin: 50px auto 0;
   line-height: 2;
-  
+  color: #777;
+  text-align: center;
+
 }
